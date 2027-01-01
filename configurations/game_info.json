@@ -1,0 +1,20 @@
+{
+ "id": "village-to-megacity",
+ "title": "Village to Megacity",
+ "slug": "village-to-megacity",
+ "order": 12,
+ "tagline": "Grow a hamlet into a megacity.",
+ "category": "Progression Universe",
+ "tags": [
+  "Strategy",
+  "Tycoon"
+ ],
+ "version": "0.0.0",
+ "status": "planned",
+ "android_package": "com.baniantree.villagetomegacity",
+ "platforms": [],
+ "languages": [
+  "en"
+ ],
+ "accessibility": []
+}
