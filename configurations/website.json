@@ -1,0 +1,56 @@
+{
+  "id": "p12",
+  "slug": "village-to-megacity",
+  "name": "Village to Megacity",
+  "tagline": "Grow a hamlet into a megacity.",
+  "description": "Grow a hamlet into a megacity. Old streets stay under the new city, so early plans still matter at the end.",
+  "overview": "Village to Megacity is a planned game in the Progression Universe. Place buildings, merge and upgrade them, and keep people housed, fed and moving. You climb step by step: village, town, city, metropolis, megacity. What makes it different: old streets stay under the new city, so early plans still matter at the end. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "category": "Progression Universe",
+  "alsoIn": [
+    "Strategy",
+    "Simulation"
+  ],
+  "tags": [
+    "strategy",
+    "tycoon",
+    "progression"
+  ],
+  "coverImage": "/games/village-to-megacity/card.jpg",
+  "screenshots": [],
+  "trailerUrl": null,
+  "gameUrl": null,
+  "googlePlayUrl": null,
+  "appStoreUrl": null,
+  "sourceUrl": "https://github.com/tgopinath1992/village-to-megacity",
+  "version": "0.0.0",
+  "updatedDate": "2027-01-02",
+  "playerMode": [
+    "single"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 1,
+  "difficulty": "Easy",
+  "difficultyLevels": [],
+  "featured": false,
+  "status": "coming-soon",
+  "forKids": true,
+  "ageRange": "8+",
+  "devices": [
+    "Web",
+    "Mobile web",
+    "Tablet",
+    "Desktop"
+  ],
+  "features": [
+    "Place, merge and upgrade buildings",
+    "Village, town, city, metropolis, megacity",
+    "Old streets stay under the new city",
+    "Keep people housed, fed and moving"
+  ],
+  "howToPlay": [
+    "Place buildings, merge and upgrade them, and keep people housed, fed and moving.",
+    "Village, town, city, metropolis, megacity.",
+    "Old streets stay under the new city, so early plans still matter at the end."
+  ],
+  "accent": "#F2C14E"
+}
