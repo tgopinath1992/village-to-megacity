@@ -43,7 +43,7 @@
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/village-to-megacity",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -84,6 +84,7 @@
   "privacyUrl": "/privacy",
   "releaseDate": "2027-01-02",
   "releaseNotes": [
+    "The people in the streets are now human. The land around the city is calmer.",
     "First playable version, small on purpose."
   ],
   "accessibility": [

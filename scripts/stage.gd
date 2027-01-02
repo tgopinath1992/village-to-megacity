@@ -12,9 +12,9 @@ const CELL := 1.9
 const DEEP := 2.7
 const ROAD := [Color("c79a62"), Color("b9a68c"), Color("a99c8d"), Color("646a78"), Color("4c5466")]
 const PLATE := [Color("8cc653"), Color("9fce62"), Color("c9c3a4"), Color("c9c8c0"), Color("cfd3d8")]
-const TRAFFIC := [["cart", "cat", "bicycle", "rabbit"], ["bicycle", "cat", "rickshaw", "bear", "cart", "fox"], ["rickshaw", "car", "bear", "bicycle", "van", "rabbit"], ["car", "bus", "van", "bear", "rickshaw", "fox"], ["tram", "pod", "bus", "car", "pod", "bear"]]
-const WALK := ["cat", "bear", "rabbit", "fox"]
-const SPEED := {"cart": 0.55, "cat": 0.5, "bear": 0.52, "rabbit": 0.55, "fox": 0.5, "bicycle": 1.0, "rickshaw": 1.2, "car": 1.6, "bus": 1.1, "van": 1.3, "tram": 1.3, "pod": 1.9}
+const TRAFFIC := [["cart", "woman1", "bicycle", "woman2"], ["bicycle", "woman1", "rickshaw", "man1", "cart", "man2"], ["rickshaw", "car", "man1", "bicycle", "van", "woman2"], ["car", "bus", "van", "man1", "rickshaw", "man2"], ["tram", "pod", "bus", "car", "pod", "man1"]]
+const WALK := ["woman1", "man1", "woman2", "man2"]
+const SPEED := {"cart": 0.55, "woman1": 0.5, "man1": 0.52, "woman2": 0.55, "man2": 0.5, "bicycle": 1.0, "rickshaw": 1.2, "car": 1.6, "bus": 1.1, "van": 1.3, "tram": 1.3, "pod": 1.9}
 const BIG := {"home5": 0.95, "home6": 0.95, "food6": 0.95, "work5": 0.98, "work6": 1.05, "home4": 1.0, "work1": 1.15, "food1": 1.0}
 var game: CityGame
 var _rows := 2.0
@@ -137,7 +137,7 @@ func _land() -> void:
 	# The land round the city: fields and trees first, later houses and high towers.
 	var rnd := RandomNumberGenerator.new()
 	rnd.seed = 7
-	for i in 64:
+	for i in 27:
 		var a := i * 2.39996
 		var d := far * sqrt(rnd.randf_range(0.3, 0.9))
 		var p := Vector3(cos(a) * d, -0.1, sin(a) * d + mid)
@@ -148,12 +148,12 @@ func _land() -> void:
 			var houses: Array = ["home2", "home3", "food4", "home2"] if era < 4 else ["block1", "block2", "block3", "home5"]
 			still(houses[i % 4], p, atan2(p.x, p.z - mid), s * (0.9 if era < 4 else 0.85))
 		else:
-			still(["tree", "pine", "fruit", "round", "bush", "rock", "tree", "grass", "flower"][i % 9], p, a, s)
+			still(["tree", "round", "bush"][i % 3 if era < 2 else (i / 3) % 3], p, a, s)
 	for i in 5:
 		var a := 0.6 + i * 1.256
 		still("hill", Vector3(cos(a) * far * 0.9, -0.2, sin(a) * far * 0.9 + mid), a, 1.5 + (i % 3) * 0.5)
-	for i in 6:
-		var a := i * 1.047 + 0.3
+	for i in 3:
+		var a := i * 2.094 + 0.3
 		still("rock", Vector3(cos(a) * (far + 1.2), -0.75, sin(a) * (far + 1.2) + mid), a, 1.0)
 	keep()
 

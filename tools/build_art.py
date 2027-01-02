@@ -65,6 +65,6 @@ for im, n in zip(cells("city-homes.webp", 4, 3, 288, 4, low=True), names): save(
 names = ["work1", "work2", "work3", "work4", "work5", "work6", "banyan", "clock", "wheel", "stadium", "tower", "crane"]
 for im, n in zip(cells("city-work.webp", 4, 3, 288, 4, low=True), names): save(im, f"buildings/{n}.webp", 90)
 names = ["cart", "bicycle", "cat", "bear", "rickshaw", "car", "bus", "van", "tram", "pod", "balloon", "plane"]
-for im, n in zip(cells("city-life.webp", 4, 3, 224, 4, low=True, haze=60), names): save(im, f"life/{n}.webp", 90)
+for im, n in zip(cells("city-life.webp", 4, 3, 224, 4, low=True, haze=60), names): n not in ("bear", "cat", "bicycle") and save(im, f"life/{n}.webp", 90)
 # The painted places stay in documentation/originals: the game shows a 3D scene instead.
 brand(.5, .5, .95, 1, "buildings/home1.webp")

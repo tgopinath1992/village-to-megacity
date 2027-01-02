@@ -1,4 +1,4 @@
-# Status: 0.1.0, small playable version
+# Status: 0.1.1, small playable version
 
 ## In the game
 One thatched hut, one vegetable patch and one dirt path: grow them into a megacity. Put two equal buildings together to get a better one, keep homes, food and work in step, and choose the character of every new street: market, garden or craft. That choice stays. Carts turn into trams, lamps come on at night, and landmarks rise behind the roofs. When the city is full of life, found the next one.
