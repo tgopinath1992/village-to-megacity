@@ -4,7 +4,7 @@
   "name": "Village to Megacity",
   "tagline": "Grow a hamlet into a megacity.",
   "description": "Two huts and a dusty lane grow into a 3D megacity. Join equal buildings, give every street a character, and keep homes, food and work in step.",
-  "overview": "It starts with a hut, a vegetable patch and a goat cart. Build homes, food and work, drag two equal buildings together and get a bigger one: a hut becomes a house, a block of flats, a green tower. The smallest of the three sets the pace, so a good city keeps them in step. Each new street gets a character that stays for ever: market, garden or craft. Turn the city to see it from every side, by day and with lights in the windows at night. Bicycles become buses and trams, landmarks rise, and then you found the next city. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
+  "overview": "It starts with a hut, a vegetable patch and a goat cart. Build homes, food and work, drag two equal buildings together and get a bigger one: a hut becomes a house, a block of flats, a green tower. The smallest of the three sets the pace, so a good city keeps them in step. Each new street gets a character that stays for ever: market, garden or craft. Turn the city to see it from every side, by day and with lights in the windows at night. Bicycles become buses and trams, landmarks rise, and then you found the next city. It runs in the browser and has not been tested on many phones yet. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Strategy",
@@ -53,7 +53,7 @@
   "difficulty": "Easy",
   "difficultyLevels": [],
   "featured": false,
-  "status": "beta",
+  "status": "live",
   "forKids": true,
   "ageRange": "8+",
   "devices": [
