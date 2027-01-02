@@ -292,7 +292,7 @@ func _look() -> void:
 	stats.raise_to("people", people())
 	achievements.check(stats)
 
-## One step of the autopilot.
+## One step of a steady player, for the tests.
 func help() -> String:
 	if star >= 0 and _star_left < float(cfg.star_time) - 4.0:
 		take_star(star)

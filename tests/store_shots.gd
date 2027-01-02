@@ -32,7 +32,6 @@ func _ready() -> void:
 
 func scene(i: int) -> void:
 	var g: CityGame = main.game
-	main.auto = false
 	g.era = [0, 2, 4, 3, 1, 0][i]
 	g.streets = ["", "green", "market", "craft", "green", "market"].slice(0, 2 + g.era)
 	g.day = [0.35, 0.4, 0.3, 0.97, 0.45, 0.35][i]

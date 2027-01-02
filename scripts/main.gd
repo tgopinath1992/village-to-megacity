@@ -15,7 +15,6 @@ var _hint: Label
 var _row: HBoxContainer
 var _buy: Array = []
 var _grow: Button
-var _hand := 0.0
 
 func _ready() -> void:
 	tabs = ["build", "streets", "marks", "city", "more"]
@@ -84,7 +83,6 @@ func _make_stage() -> Control:
 	view.game = game
 	view.font = heading
 	view.dropped.connect(func(a: int, b: int) -> void:
-		_hand = 5.0
 		if game.drop(a, b):
 			view.pop(b)
 			BT.audio.play("place"))
@@ -97,7 +95,6 @@ func _make_stage() -> Control:
 	return view
 
 func _build(k: int, at := -1) -> void:
-	_hand = 3.0
 	if game.buy(k, at) >= 0:
 		BT.audio.play("build", randf_range(0.95, 1.1), 0.6)
 		BT.haptics.pulse(12)
@@ -106,23 +103,6 @@ func _build(k: int, at := -1) -> void:
 
 func _worth() -> float:
 	return game.income()
-
-func _auto() -> void:
-	_hand -= 0.35
-	if view._take >= 0 or _hand > 0.0:
-		return
-	match game.help():
-		"build": BT.audio.play("place", randf_range(0.95, 1.1), 0.35)
-		"mark":
-			view.celebrate()
-			BT.audio.play("good")
-
-func _big() -> Callable:
-	if game.can_found():
-		return func() -> void: game.found()
-	if game.can_grow():
-		return func() -> void: game.grow(game.best_street())
-	return Callable()
 
 func _ask_street() -> void:
 	if not game.can_grow() or _overlay:

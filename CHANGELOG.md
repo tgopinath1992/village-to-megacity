@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.2 - 2027-01-02
+You play by hand now: the Auto button is gone. Everything you buy still works for you. The speed button stays.
+
 ## 0.1.1 - 2027-01-02
 The people in the streets are now human. The land around the city is calmer.
 
