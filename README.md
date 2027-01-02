@@ -5,7 +5,7 @@ One thatched hut, one vegetable patch and one dirt path: grow them into a megaci
 A BanianTree Games project, made with Godot 4.7.2. See [IMPLEMENTATION_STATUS.md](IMPLEMENTATION_STATUS.md) for what is done and what is not.
 
 ## Play and change it
-Open the folder in Godot 4.7.2 and press Play, or use a Codespace. Q, W and E build homes, food and work, Space puts equal buildings together. A switches the autopilot, S changes the speed. Drag, or use the left and right arrows, to turn the 3D view.
+Open the folder in Godot 4.7.2 and press Play, or use a Codespace. Q, W and E build homes, food and work, Space puts equal buildings together. S changes the speed. Drag, or use the left and right arrows, to turn the 3D view.
 
 ```bash
 godot --headless --path . --import

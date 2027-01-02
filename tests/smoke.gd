@@ -6,6 +6,8 @@ func _ready() -> void:
 	await get_tree().process_frame
 	main.game.wallet.add("coins", 4e5)
 	for i in 4000:
+		if i % 4 == 0:
+			play(main)
 		main._process(0.1)
 		if i % 5 == 0:
 			main.view._process(0.1)
@@ -22,7 +24,6 @@ func _ready() -> void:
 	main.set_speed(4)
 	main.set_speed(1)
 	# By hand: build, drag two equal buildings together, help a neighbour, wave, open a street.
-	main.auto = false
 	var g: CityGame = main.game
 	g._empty()
 	g.era = 0
@@ -112,3 +113,13 @@ func _ready() -> void:
 func tap(main: BTShell, at: Vector2) -> void:
 	main.view.press(at)
 	main.view.release(at)
+
+## A steady player: one small step at a time, only things a player can do.
+func play(main: BTShell) -> void:
+	main.game.help()
+	if main.game.can_found():
+		main.game.found()
+	elif main.game.can_grow():
+		main.game.grow(main.game.best_street())
+	if main.goals.is_done():
+		main.take_goal()
