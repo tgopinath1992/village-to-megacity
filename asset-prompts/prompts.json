@@ -4,6 +4,36 @@
    "size": "1536x1024",
    "transparent": false,
    "prompt": "Create an image, landscape 3:2 (1536x1024). Key art for a game called Village to Megacity: a round city diorama rising like a hill in the centre, thatched cottages, a well, farm fields and a banyan tree at the front, growing upward into tiled town houses and a clock tower, then modern buildings with rooftop gardens and a monorail, and gleaming futuristic towers at the top against a golden sky. Main subject centred, with spare room at left and right. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, warm key light from upper left, cool rim light, crisp silhouettes, saturated but natural colours. No people, no hands, no text, no letters, no logos, no watermark."
+  },
+  "city-homes": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 12 separate small city buildings in a strict grid of 4 columns and 3 rows, each centred in its cell, same visual size, clear empty space between them, nothing touching. Each building is complete, seen from the front and slightly from above, on no ground. Row 1, homes that grow: a tiny round mud hut with a thatched roof; a small cottage with a red tiled roof; a two storey house with a balcony; a four storey brick apartment house. Row 2: a tall modern apartment tower with plants on the balconies; a shining glass skyscraper home with a garden on top; then food places: a small vegetable patch with a fence; a fruit market stall with a striped awning. Row 3: a wooden farm barn with a silo; a bakery shop with a chimney; a large food market hall with arches; a tall glass vertical farm tower full of green plants. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, light from above, crisp silhouettes, saturated but natural colours. No people, no text, no letters, no grid lines, no ground shadows, no watermark."
+  },
+  "city-work": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 12 separate small city buildings in a strict grid of 4 columns and 3 rows, each centred in its cell, same visual size, clear empty space between them, nothing touching. Each building is complete, seen from the front and slightly from above, on no ground. Row 1, work places that grow: an open wooden carpenter shed; a stone blacksmith workshop with a chimney; a brick workshop with big windows; a red brick factory with two chimneys. Row 2: a modern office building of glass and stone; a futuristic science tower with a round top; then landmarks: a huge old banyan tree with a stone bench ring; a tall stone clock tower without numbers. Row 3: a colourful ferris wheel; a round sports stadium; a tall slender television tower with a round lookout; a yellow building crane. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, light from above, crisp silhouettes, saturated but natural colours. No people, no text, no letters, no grid lines, no ground shadows, no watermark."
+  },
+  "city-life": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 12 separate small moving things for a city game in a strict grid of 4 columns and 3 rows, each centred in its cell, same visual size, clear empty space between them, nothing touching. All seen from the side and facing RIGHT. Row 1: a wooden cart pulled by a white bullock; a goat riding a bicycle; a walking cat in a blue dress carrying a basket; a walking bear in a suit carrying a briefcase. Row 2: a yellow and green auto rickshaw; a small blue car; a red double decker bus; a white delivery van. Row 3: a long green tram; a round white futuristic electric pod car; a striped hot air balloon; a small passenger aeroplane. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, light from above, crisp silhouettes, saturated but natural colours. No people, no text, no letters, no grid lines, no ground shadows, no watermark."
+  },
+  "city-village": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: a green valley seen from high above at an angle; the lower three quarters are a broad, flat, completely empty meadow of short even green grass; along the top edge only, soft hills, a river bend, palm trees and a pale blue morning sky. Empty, uncluttered meadow. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, bright cheerful light, saturated but natural colours. No people, no animals, no text, no letters, no signs, no watermark."
+  },
+  "city-town": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: the edge of a growing town seen from high above at an angle; the lower three quarters are a broad, flat, completely empty ground of even light sandy green grass and pale paving; along the top edge only, a river with a stone bridge, small red roofs, trees and a warm afternoon sky. Empty, uncluttered ground. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, bright cheerful light, saturated but natural colours. No people, no animals, no text, no letters, no signs, no watermark."
+  },
+  "city-mega": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: a modern city plaza seen from high above at an angle; the lower three quarters are a broad, flat, completely empty ground of even light grey stone paving with thin lawn strips; along the top edge only, a wide blue river, a long bridge, a skyline of many glass towers and a pink golden evening sky. Empty, uncluttered ground. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, bright cheerful light, saturated but natural colours. No people, no animals, no text, no letters, no signs, no watermark."
   }
  }
 }

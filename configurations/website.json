@@ -3,8 +3,8 @@
   "slug": "village-to-megacity",
   "name": "Village to Megacity",
   "tagline": "Grow a hamlet into a megacity.",
-  "description": "Grow a hamlet into a megacity. Old streets stay under the new city, so early plans still matter at the end.",
-  "overview": "Village to Megacity is a planned game in the Progression Universe. Place buildings, merge and upgrade them, and keep people housed, fed and moving. You climb step by step: village, town, city, metropolis, megacity. What makes it different: old streets stay under the new city, so early plans still matter at the end. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "description": "Two huts and a dusty lane grow into a 3D megacity. Join equal buildings, give every street a character, and keep homes, food and work in step.",
+  "overview": "It starts with a hut, a vegetable patch and a goat cart. Build homes, food and work, drag two equal buildings together and get a bigger one: a hut becomes a house, a block of flats, a green tower. The smallest of the three sets the pace, so a good city keeps them in step. Each new street gets a character that stays for ever: market, garden or craft. Turn the city to see it from every side, by day and with lights in the windows at night. Bicycles become buses and trams, landmarks rise, and then you found the next city. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Strategy",
@@ -16,13 +16,34 @@
     "progression"
   ],
   "coverImage": "/games/village-to-megacity/card.jpg",
-  "screenshots": [],
+  "screenshots": [
+    {
+      "src": "/games/village-to-megacity/screen-desktop.jpg",
+      "alt": "A small village with huts, a barn and a crane beside a dusty lane",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/village-to-megacity/screen-desktop-2.jpg",
+      "alt": "A megacity with towers, wide streets, trams and a Ferris wheel",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/village-to-megacity/screen-phone.jpg",
+      "alt": "A small village with huts, a barn and a crane beside a dusty lane, on a phone",
+      "kind": "phone"
+    },
+    {
+      "src": "/games/village-to-megacity/screen-phone-2.jpg",
+      "alt": "A megacity with towers, wide streets, trams and a Ferris wheel, on a phone",
+      "kind": "phone"
+    }
+  ],
   "trailerUrl": null,
-  "gameUrl": null,
+  "gameUrl": "https://village-to-megacity-web.vercel.app",
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/village-to-megacity",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -32,7 +53,7 @@
   "difficulty": "Easy",
   "difficultyLevels": [],
   "featured": false,
-  "status": "coming-soon",
+  "status": "beta",
   "forKids": true,
   "ageRange": "8+",
   "devices": [
@@ -42,15 +63,33 @@
     "Desktop"
   ],
   "features": [
-    "Place, merge and upgrade buildings",
-    "Village, town, city, metropolis, megacity",
-    "Old streets stay under the new city",
-    "Keep people housed, fed and moving"
+    "Real 3D: drag to turn the view, pinch or scroll to come closer",
+    "Join equal buildings into bigger ones",
+    "Eighteen buildings from hut to sky tower",
+    "Streets with a character you choose",
+    "Day, night, market days and five landmarks",
+    "An autopilot you can switch on and off, and 1×, 2× and 4× speed",
+    "Saves on your device, with no login"
   ],
   "howToPlay": [
-    "Place buildings, merge and upgrade them, and keep people housed, fed and moving.",
-    "Village, town, city, metropolis, megacity.",
-    "Old streets stay under the new city, so early plans still matter at the end."
+    "Press Homes, Food or Work to build on a free lot.",
+    "Drag a building onto an equal one to join them, or onto a free lot to move it. Drag the ground to turn the city.",
+    "Tap the star when it appears, and wave at the traffic.",
+    "Choose what each new street should be.",
+    "Grow plans and landmarks, then found a new city."
   ],
-  "accent": "#F2C14E"
+  "accent": "#F2C14E",
+  "iconImage": "/games/village-to-megacity/icon.jpg",
+  "supportUrl": "https://github.com/tgopinath1992/village-to-megacity/issues/new/choose",
+  "privacyUrl": "/privacy",
+  "releaseDate": "2027-01-02",
+  "releaseNotes": [
+    "First playable version, small on purpose."
+  ],
+  "accessibility": [
+    "Keyboard play",
+    "Less movement",
+    "High contrast",
+    "Larger text"
+  ]
 }

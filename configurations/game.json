@@ -1,0 +1,174 @@
+{
+ "cols": 5,
+ "rows": 2,
+ "kinds": [
+  "home",
+  "food",
+  "work"
+ ],
+ "price": {
+  "base": 10.0,
+  "step": 3.2,
+  "growth": 1.2
+ },
+ "value": 2.6,
+ "rest": 0.05,
+ "streets": {
+  "market": {
+   "kind": 1,
+   "add": 0.6
+  },
+  "green": {
+   "kind": 0,
+   "add": 0.6
+  },
+  "craft": {
+   "kind": 2,
+   "add": 0.6
+  }
+ },
+ "eras": [
+  {
+   "id": "village",
+   "people": 0,
+   "scene": "village",
+   "mark": "banyan"
+  },
+  {
+   "id": "town",
+   "people": 100,
+   "scene": "village",
+   "mark": "clock"
+  },
+  {
+   "id": "city",
+   "people": 1200,
+   "scene": "town",
+   "mark": "wheel"
+  },
+  {
+   "id": "metropolis",
+   "people": 15000,
+   "scene": "town",
+   "mark": "stadium"
+  },
+  {
+   "id": "megacity",
+   "people": 220000,
+   "scene": "mega",
+   "mark": "tower"
+  }
+ ],
+ "next_city": 2500000,
+ "city_growth": 5.0,
+ "city_bonus": 1.0,
+ "marks": [
+  {
+   "id": "banyan",
+   "cost": 120
+  },
+  {
+   "id": "clock",
+   "cost": 2600
+  },
+  {
+   "id": "wheel",
+   "cost": 70000
+  },
+  {
+   "id": "stadium",
+   "cost": 1900000
+  },
+  {
+   "id": "tower",
+   "cost": 50000000
+  }
+ ],
+ "mark_bonus": 0.5,
+ "plans": [
+  {
+   "id": "yard",
+   "base_cost": 250,
+   "growth": 5.0
+  },
+  {
+   "id": "trade",
+   "base_cost": 60,
+   "growth": 1.55
+  },
+  {
+   "id": "crew",
+   "base_cost": 150,
+   "growth": 1.9,
+   "max_level": 10
+  },
+  {
+   "id": "lamps",
+   "base_cost": 400,
+   "growth": 2.3,
+   "max_level": 12
+  }
+ ],
+ "star_every": 22.0,
+ "star_time": 14.0,
+ "fair_every": 95.0,
+ "fair_time": 18.0,
+ "achievements": [
+  {
+   "id": "two",
+   "stat": "merges",
+   "goal": 1
+  },
+  {
+   "id": "hundred",
+   "stat": "people",
+   "goal": 100
+  },
+  {
+   "id": "town",
+   "stat": "era",
+   "goal": 1
+  },
+  {
+   "id": "stars",
+   "stat": "stars",
+   "goal": 20
+  },
+  {
+   "id": "city",
+   "stat": "era",
+   "goal": 2
+  },
+  {
+   "id": "merger",
+   "stat": "merges",
+   "goal": 200
+  },
+  {
+   "id": "metropolis",
+   "stat": "era",
+   "goal": 3
+  },
+  {
+   "id": "marks",
+   "stat": "marks",
+   "goal": 5
+  },
+  {
+   "id": "megacity",
+   "stat": "era",
+   "goal": 4
+  },
+  {
+   "id": "second",
+   "stat": "cities",
+   "goal": 1
+  },
+  {
+   "id": "third",
+   "stat": "cities",
+   "goal": 3
+  }
+ ],
+ "pace": 0.12
+}
